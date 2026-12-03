@@ -1,0 +1,16 @@
+{
+  "catalogUrl": "https://raw.githubusercontent.com/piloottt1/laa-packs/main/catalog.v3.json",
+  "updatesManifest": "launcher-native.json",
+  "elyClientId": "laa-launcher3",
+  "discordUrl": "https://discord.gg/wweVSEV5ng",
+  "javaApiUrl": "https://api.adoptium.net/v3/assets/latest/{major}/hotspot?architecture={arch}&image_type=jdk&os={os}&vendor=eclipse",
+  "accentPresets": ["#0B7229", "#236A9A", "#694A90", "#9A6B25", "#95435E"],
+  "translations": {
+    "ru": "i18n/ru.json",
+    "en": "i18n/en.json"
+  },
+  "editorTranslations": {
+    "ru": "i18n/editor/ru.json",
+    "en": "i18n/editor/en.json"
+  }
+}
