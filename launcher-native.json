@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "0.3.13",
+  "version": "0.3.14",
   "assets": {
     "windows-x64": {
-      "url": "https://github.com/piloottt1/laa-packs/releases/download/launcher-native-v0.3.13/LAA-Launcher-v0.3.13-windows-x64.zip",
-      "size": 34791520,
-      "sha256": "abe7a9aa63f44249188b5d39d7b7c6763bce5830226cf9dd678e0a5fdcbe974e"
+      "url": "https://github.com/piloottt1/laa-packs/releases/download/launcher-native-v0.3.14/LAA-Launcher-v0.3.14-windows-x64.zip",
+      "size": 34797251,
+      "sha256": "8cab8e5d9734b5ffd74fcd75b2ef8ef64394f5ee779b8df076a000060dbb428c"
     }
   }
 }
