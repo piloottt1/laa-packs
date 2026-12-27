@@ -3,12 +3,12 @@
   "version": "5.0.8",
   "assets": {
     "windows-x64": {
-      "url": "https://github.com/piloottt1/laa-packs/releases/download/launcher-v5.0.8/LAA-Launcher-v5.0.8-windows-x64.zip",
+      "url": "https://github.com/piloottt1/laa-launcher/releases/download/v5.0.8/LAA-Launcher-v5.0.8-windows-x64.zip",
       "size": 87838901,
       "sha256": "15f23238dbd73d24dde3c2e040ccabe1f3555cfeaf0269f710c912e90f06be8c"
     },
     "linux-x64": {
-      "url": "https://github.com/piloottt1/laa-packs/releases/download/launcher-v5.0.8/LAA-Launcher-v5.0.8-linux-x64.zip",
+      "url": "https://github.com/piloottt1/laa-launcher/releases/download/v5.0.8/LAA-Launcher-v5.0.8-linux-x64.zip",
       "size": 129500425,
       "sha256": "475f3fd1333fc860c8d4843de9366da68508b3a8e78d428274888ac4bc2daa31"
     }
