@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="30" viewBox="0 0 250 30">
+  <path d="M0 16h23" stroke="{accentSoft}" stroke-width="1"/>
+  <text x="34" y="19" fill="{accentSoft}" font-family="Manrope" font-size="10" font-weight="800" letter-spacing="1.7">{text:home.subtitle}</text>
+</svg>

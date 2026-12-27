@@ -1,7 +1,9 @@
 # LAA Packs
 
-Сборки LAA для игры с друзьями. Выбирай сборку в **LAA Launcher**, нажимай «Играть» и отправляйся в игру.
+[Скачать LAA Launcher 5.0.8](https://github.com/piloottt1/laa-packs/releases/tag/launcher-v5.0.8) · [Клиент GT New Horizons 2.9.3](https://github.com/piloottt1/laa-packs/releases/tag/pack-gtnh-2.9.3-laa.1)
 
-**LAA Launcher** — портативный лаунчер: его достаточно скачать и распаковать. Он сам загрузит выбранную сборку, подготовит Java и проверит обновления. Можно играть по нику или войти через Ely.by.
+Скачай ZIP для Windows или Linux x64 и распакуй его в отдельную папку. Запусти **laa-launcher**, введи ник или войди через Ely.by. Выбери **GT New Horizons** и нажми **«Установить и играть»**.
 
-[Скачать лаунчер и посмотреть сборки](https://github.com/piloottt1/laa-packs/releases)
+Лаунчер сам скачает Java и клиент с дополнительными модами LAA. Если ты уже играл на сервере, используй прежний ник. Для запуска через LAA отдельно скачивать файлы сборки не нужно.
+
+В комплект входят [LAA Freesm](https://github.com/piloottt1/laa-freesm) и редактор карточек LAA Pack Editor.

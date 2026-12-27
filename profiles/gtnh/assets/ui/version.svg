@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="36" viewBox="0 0 174 36">
+  <rect x="0.5" y="0.5" width="173" height="35" rx="17.5" fill="{accentDark}" stroke="{accentSoft}" stroke-opacity="0.56"/>
+  <text x="15" y="23" fill="#ffffff" font-family="Manrope" font-size="10" font-weight="800">{text:home.version}</text>
+</svg>

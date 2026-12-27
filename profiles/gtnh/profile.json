@@ -9,7 +9,7 @@
   "nameKey": "pack.name",
   "java": 25,
   "server": "piloottt.millida.host:25565",
-  "accentColor": "#00bf13",
+  "accentColor": "#0b7229",
   "update": {
     "userWins": true,
     "keep": [
@@ -37,49 +37,41 @@
         "id": "home",
         "layers": [
           {
-            "id": "subtitle",
-            "type": "text",
-            "textKey": "home.subtitle",
+            "id": "background",
+            "type": "svg",
+            "asset": "ui/background.svg",
             "rect": [
-              0.06,
-              0.12,
-              0.52,
-              0.1
+              0,
+              0,
+              1,
+              1
             ],
-            "z": 10,
-            "font": "Manrope",
-            "size": 10,
-            "color": "#d4ffac"
+            "z": 0,
+            "opacity": 1
+          },
+          {
+            "id": "subtitle",
+            "type": "svg",
+            "asset": "ui/subtitle.svg",
+            "rect": [0.0589, 0.1417, 0.3425, 0.0833],
+            "z": 1,
+            "opacity": 1
           },
           {
             "id": "version",
-            "type": "text",
-            "textKey": "home.version",
-            "rect": [
-              0.59,
-              0.12,
-              0.36,
-              0.1
-            ],
-            "z": 11,
-            "font": "Manrope",
-            "size": 10,
-            "color": "#edffdf"
+            "type": "svg",
+            "asset": "ui/version.svg",
+            "rect": [0.426, 0.1417, 0.2384, 0.1],
+            "z": 2,
+            "opacity": 1
           },
           {
             "id": "headline",
-            "type": "text",
-            "rect": [
-              0.06,
-              0.32,
-              0.87,
-              0.5
-            ],
-            "z": 20,
-            "font": "Unbounded",
-            "size": 47,
-            "color": "#ffffff",
-            "textKey": "home.headline"
+            "type": "svg",
+            "asset": "ui/headline.svg",
+            "rect": [0.0589, 0.3111, 0.8767, 0.4167],
+            "z": 3,
+            "opacity": 1
           }
         ]
       }
