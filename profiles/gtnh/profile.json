@@ -8,7 +8,7 @@
   "defaultLanguage": "ru",
   "nameKey": "pack.name",
   "java": 25,
-  "server": "piloottt.millida.host:25565",
+  "server": "193.232.53.1:20065",
   "accentColor": "#0b7229",
   "update": {
     "userWins": true,
@@ -21,7 +21,6 @@
       ".minecraft/serverutilities",
       ".minecraft/shaderpacks",
       ".minecraft/resourcepacks",
-      ".minecraft/servers.dat",
       ".minecraft/options.txt"
     ],
     "packWins": [

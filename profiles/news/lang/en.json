@@ -1,0 +1,9 @@
+{
+  "name": "News",
+  "section": "NEWS   /   GTNH 2.9.3",
+  "title": "The GTNH server",
+  "line": "is back online",
+  "hint": "Select GT New Horizons and click Play.",
+  "release": "LAA Launcher 5.0 is here",
+  "detail": "Now built with Rust. Modpack and Java updates are automatic."
+}

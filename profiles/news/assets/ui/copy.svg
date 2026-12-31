@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="360" viewBox="0 0 730 360">
+<g font-family="Manrope" fill="#ffffff">
+<circle cx="47" cy="42" r="5" fill="{accentSoft}"/>
+<text x="64" y="46" font-size="12" font-weight="800" letter-spacing="2">{text:section}</text>
+<g font-family="Unbounded" font-weight="700" font-size="37" letter-spacing="-1.4">
+<text x="40" y="101">{text:title}</text>
+<text x="40" y="146" fill="{accentSoft}">{text:line}</text></g>
+<text x="42" y="184" font-size="17" font-weight="800">193.232.53.1:20065</text>
+<text x="42" y="211" font-size="14">{text:hint}</text>
+<text x="42" y="295" font-family="Unbounded" font-size="22" font-weight="700">{text:release}</text>
+<text x="42" y="325" font-size="15">{text:detail}</text>
+</g></svg>

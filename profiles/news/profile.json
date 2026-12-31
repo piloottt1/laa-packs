@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "packId": "news",
+  "contentOnly": true,
+  "nameKey": "name",
+  "languages": [
+    "ru",
+    "en"
+  ],
+  "defaultLanguage": "ru",
+  "accentColor": "#0b7229",
+  "appearance": {
+    "fonts": [],
+    "scenes": [
+      {
+        "id": "home",
+        "layers": [
+          {
+            "id": "background",
+            "type": "svg",
+            "asset": "ui/background.svg",
+            "rect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "opacity": 1
+          },
+          {
+            "id": "horizon",
+            "type": "svg",
+            "asset": "ui/horizon.svg",
+            "rect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 1,
+            "opacity": 1
+          },
+          {
+            "id": "copy",
+            "type": "svg",
+            "asset": "ui/copy.svg",
+            "rect": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 2,
+            "opacity": 1
+          }
+        ]
+      }
+    ]
+  }
+}

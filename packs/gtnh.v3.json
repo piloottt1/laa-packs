@@ -1,17 +1,17 @@
 {
   "schema": 3,
   "id": "gtnh",
-  "version": "2.9.3-laa.2",
+  "version": "2.9.3-laa.3",
   "instanceId": "GTNH-2.9.0",
   "archive": {
-    "url": "https://github.com/piloottt1/laa-packs/releases/download/pack-gtnh-2.9.3-laa.2/GTNH-2.9.3-laa.2.zip",
-    "size": 836002380,
-    "sha256": "6752bff9310fd404fca1c57e8638b19dfc7adad7402b58db3eeff841e8a4e709"
+    "url": "https://github.com/piloottt1/laa-packs/releases/download/pack-gtnh-2.9.3-laa.3/GTNH-2.9.3-laa.3.zip",
+    "size": 836002377,
+    "sha256": "35c771d42d4c2ea946324e79bc169cadb0e64cb4eac3ec8c708e8d83aa735f3d"
   },
   "profile": {
-    "url": "https://github.com/piloottt1/laa-packs/releases/download/pack-gtnh-2.9.3-laa.1/gtnh.laapack",
-    "size": 3456,
-    "sha256": "6592500d5a3d9eb84f65ac8b0781373506db668b676bac8e484fc297886cfe1a"
+    "url": "https://github.com/piloottt1/laa-packs/releases/download/pack-gtnh-2.9.3-laa.3/gtnh.laapack",
+    "size": 3455,
+    "sha256": "21468823d08a596ec506be3eb9b25cd24d83cb9ea2c5099dfc167cffec9857c3"
   },
   "snapshots": {
     "2.9.0-laa.1": {
@@ -33,6 +33,11 @@
       "url": "https://github.com/piloottt1/laa-packs/releases/download/pack-gtnh-2.9.3-laa.2/gtnh-2.9.3-laa.2.laahash",
       "size": 3274354,
       "sha256": "25acb15f331b135c9a72b6cdc4f721108d2d7c6ee59bd5d82b79969cc1dcedeb"
+    },
+    "2.9.3-laa.3": {
+      "url": "https://github.com/piloottt1/laa-packs/releases/download/pack-gtnh-2.9.3-laa.3/gtnh-2.9.3-laa.3.laahash",
+      "size": 3274357,
+      "sha256": "8c573a92d2507c47a238f803500c3bd12c772f94735b83dce00e5244ef967bf9"
     }
   }
 }
